@@ -39,6 +39,11 @@ const menuItems = [
         description: "Prosciutto crudo, burrata, rukola",
         price: "44 zł",
       },
+      {
+        name: "Quattro Formaggi",
+        description: "Mozzarella, gorgonzola, grana padano, provolone",
+        price: "41 zł",
+      },
     ],
   },
 ]
